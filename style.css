@@ -1,0 +1,178 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  background: #faf3e3;
+  color: #3d2b1f;
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  margin: 0 0 8px;
+  font-size: 1.6rem;
+  color: #b5451b;
+}
+
+.subtitle {
+  margin: 0;
+  color: #8a6d3b;
+  font-size: 0.95rem;
+}
+
+.screen {
+  background: #fffaf0;
+  border: 1px solid #e6d5b8;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 28px 24px;
+}
+
+.hidden {
+  display: none;
+}
+
+.description {
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background: #b5451b;
+  color: #fff;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background: #96380f;
+}
+
+.progress-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #8a6d3b;
+  margin-bottom: 16px;
+}
+
+.question-text {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin: 0 0 20px;
+  color: #3d2b1f;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.choice-btn {
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 1rem;
+  border: 2px solid #e6d5b8;
+  border-radius: 8px;
+  background: #fff;
+  color: #3d2b1f;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.choice-btn:hover:not(:disabled) {
+  border-color: #b5451b;
+  background: #fff3e6;
+}
+
+.choice-btn:disabled {
+  cursor: default;
+}
+
+.choice-btn.correct {
+  background: #dff0d8;
+  border-color: #4caf50;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.choice-btn.incorrect {
+  background: #fbe4e4;
+  border-color: #e53935;
+  color: #c62828;
+  font-weight: bold;
+}
+
+.feedback {
+  padding: 14px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-weight: bold;
+}
+
+.feedback.correct {
+  background: #dff0d8;
+  color: #2e7d32;
+}
+
+.feedback.incorrect {
+  background: #fbe4e4;
+  color: #c62828;
+}
+
+.result-score {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #b5451b;
+  margin: 12px 0;
+}
+
+.result-message {
+  font-size: 1.05rem;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 420px) {
+  .screen {
+    padding: 20px 16px;
+  }
+
+  .app-header h1 {
+    font-size: 1.3rem;
+  }
+
+  .question-text {
+    font-size: 1.05rem;
+  }
+}
